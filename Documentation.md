@@ -1,5 +1,3 @@
-# Documentation
-
 ### Please note that this script is modular. Some parameters are in comments. Uncomment them to use them.
 
 ## UFT-8 conversion
